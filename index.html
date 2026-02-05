@@ -11,7 +11,7 @@
 
     <meta property="og:title" content="Modeling — искусство в стиле Dior">
     <meta property="og:description" content="Узнайте, как начать заниматься моделингом в эстетике высокой моды.">
-    <meta property="og:image" content="./image.jpeg">
+    <meta property="og:image" content="https://dasha95875.github.io/my_hobby/image.png">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://your-username.github.io/modeling-hobby">
 
@@ -20,6 +20,10 @@
     <meta name="twitter:description" content="Мой личный опыт в мире любительского моделинга.">
 
     <style>
+
+        html {
+            scroll-behavior: smooth;
+        }
         @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500&display=swap');
 
         :root {
@@ -30,7 +34,8 @@
             --dior-gray: #8C8C8C;
         }
 
-        * {
+        /* Сброс стилей */
+        * { 
             margin: 0;
             padding: 0;
             box-sizing: border-box;
@@ -109,6 +114,7 @@
             transition: color 0.3s ease;
         }
 
+        /* Эффект при наведении */
         nav a:hover {
             color: var(--dior-gold);
         }
@@ -252,7 +258,7 @@
             background-color: var(--dior-gold);
         }
 
-        /* Blockquote */
+        /* Blockquote цитаты */
         blockquote {
             font-family: 'Cormorant Garamond', serif;
             font-size: 1.4rem;
@@ -316,7 +322,7 @@
             margin-top: 10px;
         }
 
-        /* Responsive */
+        /* Responsive  Адаптивность */
         @media (max-width: 768px) {
             #main-header {
                 padding: 20px;
@@ -394,9 +400,9 @@
         <section id="tips">
             <article>
                 <h3>Рекомендации для начинающих</h3>
-                <blockquote>
+                <!-- <blockquote>
                     «Самое важное в кадре — это взгляд. Он должен рассказывать историю».
-                </blockquote>
+                </blockquote> -->
                 <p>Основные принципы успешной съемки:</p>
                 <ol>
                     <li>Высыпайтесь перед съемкой — свежесть лица важнее всего</li>
