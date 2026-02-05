@@ -1,51 +1,355 @@
 <!DOCTYPE html>
 <html lang="ru">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Моделинг как хобби: основы позирования, виды моделинга и советы для начинающих.">
-    <meta name="keywords" content="моделинг, хобби, фотосессия, позирование, мода">
+    <meta name="description" content="Моделинг как искусство: основы позирования, виды моделинга и советы для начинающих в стиле высокой моды.">
+    <meta name="keywords" content="моделинг, хобби, фотосессия, позирование, мода, диор, стиль">
     <meta name="author" content="Дарья">
 
-    <title>Моделинг: Искусство в кадре</title>
+    <title>MODELING | Christian Dior Aesthetic</title>
 
-    <meta property="og:title" content="Моделинг — больше чем просто фото">
-    <meta property="og:description" content="Узнайте, как начать заниматься моделингом и почему это отличное хобби.">
+    <meta property="og:title" content="Modeling — искусство в стиле Dior">
+    <meta property="og:description" content="Узнайте, как начать заниматься моделингом в эстетике высокой моды.">
     <meta property="og:image" content="./image.jpeg">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://your-username.github.io/modeling-hobby">
 
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Моделинг: Искусство в кадре">
+    <meta name="twitter:title" content="Modeling: искусство в кадре | Dior Aesthetic">
     <meta name="twitter:description" content="Мой личный опыт в мире любительского моделинга.">
 
     <style>
-        body {
-            font-family: sans-serif;
-            line-height: 1.6;
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 20px;
+        @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500&display=swap');
+
+        :root {
+            --dior-gold: #C2A572;
+            --dior-black: #000000;
+            --dior-white: #FFFFFF;
+            --dior-beige: #F5F1E8;
+            --dior-gray: #8C8C8C;
         }
 
-        header,
-        footer {
-            background: #f4f4f4;
-            padding: 20px;
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--dior-beige);
+            color: var(--dior-black);
+            line-height: 1.6;
+            max-width: 100%;
+            overflow-x: hidden;
+        }
+
+        .serif-font {
+            font-family: 'Cormorant Garamond', serif;
+        }
+
+        /* Header */
+        #main-header {
+            background-color: var(--dior-black);
+            color: var(--dior-white);
+            padding: 30px 50px;
             text-align: center;
+            border-bottom: 1px solid var(--dior-gold);
+            position: relative;
+            overflow: hidden;
+        }
+
+        #main-header::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--dior-gold), transparent);
+        }
+
+        #main-header h1 {
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 300;
+            font-size: 2.8rem;
+            letter-spacing: 8px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            position: relative;
+            display: inline-block;
+        }
+
+        #main-header h1::after {
+            content: "";
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 1px;
+            background-color: var(--dior-gold);
+        }
+
+        /* Navigation */
+        nav {
+            margin-top: 25px;
         }
 
         nav a {
-            margin: 0 10px;
+            margin: 0 25px;
             text-decoration: none;
-            color: #333;
+            color: var(--dior-white);
+            font-size: 0.9rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            position: relative;
+            padding: 5px 0;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: var(--dior-gold);
+        }
+
+        nav a::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 1px;
+            background-color: var(--dior-gold);
+            transition: width 0.3s ease;
+        }
+
+        nav a:hover::after {
+            width: 100%;
+        }
+
+        /* Content */
+        .content-wrapper {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 30px;
         }
 
         section {
+            margin-bottom: 80px;
+            position: relative;
+        }
+
+        section::after {
+            content: "";
+            position: absolute;
+            bottom: -40px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 1px;
+            background-color: var(--dior-gold);
+        }
+
+        h2 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.2rem;
+            font-weight: 300;
+            letter-spacing: 4px;
+            text-transform: uppercase;
             margin-bottom: 30px;
-            border-bottom: 1px solid #eee;
-            padding-bottom: 20px;
+            color: var(--dior-black);
+            position: relative;
+            display: inline-block;
+        }
+
+        h2::after {
+            content: "";
+            position: absolute;
+            bottom: -8px;
+            left: 0;
+            width: 40px;
+            height: 1px;
+            background-color: var(--dior-gold);
+        }
+
+        h3 {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.8rem;
+            font-weight: 300;
+            letter-spacing: 3px;
+            margin-bottom: 25px;
+            color: var(--dior-black);
+        }
+
+        p {
+            font-size: 1rem;
+            line-height: 1.8;
+            margin-bottom: 20px;
+            color: var(--dior-gray);
+            max-width: 700px;
+        }
+
+        strong {
+            color: var(--dior-black);
+            font-weight: 500;
+        }
+
+        /* Image Styling */
+        section img {
+            width: 100%;
+            height: 500px;
+            object-fit: cover;
+            margin: 40px 0;
+            display: block;
+            border: 1px solid rgba(194, 165, 114, 0.2);
+        }
+
+        /* Lists */
+        ul, ol {
+            margin-left: 20px;
+            margin-bottom: 25px;
+            color: var(--dior-gray);
+        }
+
+        li {
+            margin-bottom: 12px;
+            line-height: 1.6;
+            position: relative;
+            padding-left: 15px;
+        }
+
+        li::before {
+            content: "•";
+            color: var(--dior-gold);
+            position: absolute;
+            left: 0;
+        }
+
+        ol li::before {
+            content: counter(item) ".";
+            counter-increment: item;
+        }
+
+        ol {
+            counter-reset: item;
+        }
+
+        mark {
+            background-color: transparent;
+            color: var(--dior-black);
+            font-weight: 500;
+            position: relative;
+        }
+
+        mark::after {
+            content: "";
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 100%;
+            height: 1px;
+            background-color: var(--dior-gold);
+        }
+
+        /* Blockquote */
+        blockquote {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.4rem;
+            font-style: italic;
+            color: var(--dior-black);
+            border-left: 2px solid var(--dior-gold);
+            padding-left: 25px;
+            margin: 30px 0;
+            max-width: 600px;
+        }
+
+        /* Editable Section */
+        [contenteditable="true"] {
+            border: 1px solid rgba(194, 165, 114, 0.3);
+            padding: 25px;
+            background: var(--dior-white);
+            min-height: 150px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.95rem;
+            color: var(--dior-gray);
+            transition: all 0.3s ease;
+            outline: none;
+            margin-top: 20px;
+        }
+
+        [contenteditable="true"]:focus {
+            border-color: var(--dior-gold);
+            box-shadow: 0 0 0 1px rgba(194, 165, 114, 0.1);
+        }
+
+        /* Footer */
+        footer {
+            background-color: var(--dior-black);
+            color: var(--dior-gray);
+            padding: 40px;
+            text-align: center;
+            border-top: 1px solid var(--dior-gold);
+            font-size: 0.85rem;
+            letter-spacing: 1px;
+        }
+
+        footer p {
+            color: var(--dior-gray);
+            margin-bottom: 15px;
+            max-width: none;
+        }
+
+        footer a {
+            color: var(--dior-gold);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        footer a:hover {
+            color: var(--dior-white);
+            text-decoration: underline;
+        }
+
+        address {
+            font-style: normal;
+            margin-top: 10px;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            #main-header {
+                padding: 20px;
+            }
+
+            #main-header h1 {
+                font-size: 2rem;
+                letter-spacing: 4px;
+            }
+
+            nav a {
+                margin: 0 10px;
+                font-size: 0.8rem;
+                letter-spacing: 1px;
+                display: inline-block;
+                margin-bottom: 10px;
+            }
+
+            .content-wrapper {
+                padding: 40px 20px;
+            }
+
+            h2 {
+                font-size: 1.8rem;
+            }
+
+            h3 {
+                font-size: 1.5rem;
+            }
+
+            section img {
+                height: 350px;
+            }
         }
     </style>
 </head>
@@ -53,32 +357,35 @@
 <body>
 
     <header id="main-header">
-        <h1>Мир Моделинга</h1>
+        <h1 class="serif-font">MODELING ART</h1>
         <nav>
-            <a href="#about" tabindex="1">О хобби</a>
-            <a href="#types" tabindex="2">Виды</a>
-            <a href="#tips" tabindex="3">Советы</a>
+            <a href="#about" tabindex="1">О ИСКУССТВЕ</a>
+            <a href="#types" tabindex="2">НАПРАВЛЕНИЯ</a>
+            <a href="#tips" tabindex="3">РЕКОМЕНДАЦИИ</a>
         </nav>
     </header>
 
     <main class="content-wrapper">
 
         <section id="about">
-            <h2>Что такое моделинг?</h2>
+            <h2>Искусство моделинга</h2>
             <p>
-                <strong>Моделинг</strong> — это не только профессия, но и увлекательное <em>хобби</em>.
-                Это искусство владения своим телом, мимикой и умение передавать эмоции через объектив камеры.
+                <strong>Моделинг</strong> — это не только профессия, но и утонченное <em>искусство</em>.
+                Это мастерство владения пластикой тела, мимикой и умение передавать эмоции через объектив камеры.
+                Каждый кадр — это история, рассказанная без слов.
             </p>
+            <img src="image.png" alt="Пример модельной съемки в стиле высокой моды" style="width: 100%; height: auto;">
             <p title="Time for Print — Время за распечатки">
-                Многие начинают с TFP-съемок, где модель и фотограф работают ради пополнения портфолио.
+                Многие начинают с TFP-съемок, где модель и фотограф работают ради пополнения портфолио, 
+                создавая произведения в духе высокой моды.
             </p>
         </section>
 
         <section id="types">
-            <h3>Популярные направления</h3>
+            <h3>Направления в моделинге</h3>
             <ul>
-                <li><mark>Фэшн-моделинг</mark> (Fashion) — работа на подиуме и для журналов.</li>
-                <li>Коммерческая съемка — реклама товаров и услуг.</li>
+                <li><mark>Фэшн-моделинг</mark> (Fashion) — искусство подиума и глянцевых изданий.</li>
+                <li>Коммерческая съемка — эстетика рекламы товаров и услуг.</li>
                 <li>Портретная съемка (Beauty) — акцент на лице и макияже.</li>
                 <li>Арт-ню — художественная обнаженная натура.</li>
             </ul>
@@ -86,35 +393,39 @@
 
         <section id="tips">
             <article>
-                <h3>Советы начинающим</h3>
+                <h3>Рекомендации для начинающих</h3>
                 <blockquote>
                     «Самое важное в кадре — это взгляд. Он должен рассказывать историю».
                 </blockquote>
-                <p>Несколько простых правил:</p>
+                <p>Основные принципы успешной съемки:</p>
                 <ol>
-                    <li>Высыпайтесь перед съемкой.</li>
-                    <li>Тренируйте позирование перед зеркалом.</li>
-                    <li>Всегда обсуждайте идеи с фотографом заранее.</li>
+                    <li>Высыпайтесь перед съемкой — свежесть лица важнее всего</li>
+                    <li>Тренируйте пластику и позирование перед зеркалом</li>
+                    <li>Всегда обсуждайте концепцию с фотографом заранее</li>
+                    <li>Изучайте работы великих фотографов моды</li>
+                    <li>Развивайте собственную эстетику и стиль</li>
                 </ol>
             </article>
         </section>
 
         <section>
             <h3>Ваши заметки</h3>
-            <div contenteditable="true" style="border: 1px dashed #ccc; padding: 10px; background: #fff;">
+            <div contenteditable="true" style="border: 1px solid rgba(194, 165, 114, 0.3); padding: 25px; background: #fff; min-height: 150px;">
                 Нажмите сюда, чтобы написать свои идеи для следующей фотосессии...
             </div>
         </section>
 
     </main>
 
-    <footer style="color: #666; font-size: 0.9em;">
-        <p>&copy; 2026 Страница о хобби. Все права защищены.</p>
+    <footer>
+        <p>&copy; 2026 MODELING ART. Все права защищены.</p>
         <address>
-            Связаться со мной: <a href="mailto:model@example.com">model@example.com</a>
+            Для связи: <a href="mailto:model@example.com">model@example.com</a>
         </address>
+        <p style="margin-top: 20px; font-size: 0.75rem; letter-spacing: 2px; color: #555;">
+            В духе эстетики высокой моды
+        </p>
     </footer>
 
 </body>
-
 </html>
